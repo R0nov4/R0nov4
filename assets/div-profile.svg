@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70" role="img" aria-label="Character Profile">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#d3bc8e" stop-opacity="0"/><stop offset="1" stop-color="#d3bc8e" stop-opacity=".9"/></linearGradient>
+<linearGradient id="r" x1="1" x2="0"><stop offset="0" stop-color="#d3bc8e" stop-opacity="0"/><stop offset="1" stop-color="#d3bc8e" stop-opacity=".9"/></linearGradient></defs>
+<rect x="60" y="34" width="365.5" height="1.5" fill="url(#l)"/>
+<rect x="774.5" y="34" width="365.5" height="1.5" fill="url(#r)"/>
+<polygon points="417.5,29 421.82,35 417.5,41 413.18,35" fill="#d3bc8e" /><polygon points="782.5,29 786.82,35 782.5,41 778.18,35" fill="#d3bc8e" />
+<polygon points="399.5,32 401.66,35 399.5,38 397.34,35" fill="#a38f62" /><polygon points="800.5,32 802.66,35 800.5,38 798.34,35" fill="#a38f62" />
+<text x="600" y="44" text-anchor="middle" font-family="Georgia,'Times New Roman','DejaVu Serif',serif" font-size="28" fill="#d3bc8e" letter-spacing="4">Character Profile</text>
+</svg>
