@@ -45,40 +45,47 @@ language:    Persian / English
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/R0nov4/ps5-kernel-qemu">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=R0nov4&repo=ps5-kernel-qemu&theme=transparent&title_color=ff2a55&text_color=c9d1d9&icon_color=ff2a55&bg_color=0d1117&border_color=3a1020&border_radius=12" />
-      </a>
-    </td>
+
+### <a href="https://github.com/R0nov4/ps5-kernel-qemu">ps5-kernel-qemu</a>
+Research harness for booting the PlayStation 5 (13.60) kernel in QEMU, reaching complete SYSINIT and SceSwapper idle state.
+
+<img src="https://img.shields.io/badge/Python-ff2a55?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/R0nov4/ps5-kernel-qemu?style=flat-square&color=7a1030&labelColor=0d1117&logo=github&logoColor=ff2a55" /> <img src="https://img.shields.io/github/forks/R0nov4/ps5-kernel-qemu?style=flat-square&color=7a1030&labelColor=0d1117&logo=github&logoColor=ff2a55" />
+
+</td>
     <td width="50%" valign="top">
-      <a href="https://github.com/R0nov4/Irminsul">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=R0nov4&repo=Irminsul&theme=transparent&title_color=ff2a55&text_color=c9d1d9&icon_color=ff2a55&bg_color=0d1117&border_color=3a1020&border_radius=12" />
-      </a>
-    </td>
+
+### <a href="https://github.com/R0nov4/Irminsul">Irminsul</a>
+A complete Genshin Impact desktop for Arch + Hyprland. 17 hand-built, standalone modules: boot splash, login, Waybar, launcher, lock, power menu and more.
+
+<img src="https://img.shields.io/badge/Python-ff2a55?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/R0nov4/Irminsul?style=flat-square&color=7a1030&labelColor=0d1117&logo=github&logoColor=ff2a55" /> <img src="https://img.shields.io/github/forks/R0nov4/Irminsul?style=flat-square&color=7a1030&labelColor=0d1117&logo=github&logoColor=ff2a55" />
+
+</td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/R0nov4/iDroid">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=R0nov4&repo=iDroid&theme=transparent&title_color=ff2a55&text_color=c9d1d9&icon_color=ff2a55&bg_color=0d1117&border_color=3a1020&border_radius=12" />
-      </a>
-    </td>
+
+### <a href="https://github.com/R0nov4/iDroid">iDroid</a>
+Fork of tiann/iDroid. Open an app. You're in iOS.
+
+<img src="https://img.shields.io/badge/C++-ff2a55?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/github/stars/R0nov4/iDroid?style=flat-square&color=7a1030&labelColor=0d1117&logo=github&logoColor=ff2a55" /> <img src="https://img.shields.io/github/forks/R0nov4/iDroid?style=flat-square&color=7a1030&labelColor=0d1117&logo=github&logoColor=ff2a55" />
+
+</td>
     <td width="50%" valign="top">
-      <a href="https://github.com/R0nov4/tcoaal-persian">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=R0nov4&repo=tcoaal-persian&theme=transparent&title_color=ff2a55&text_color=c9d1d9&icon_color=ff2a55&bg_color=0d1117&border_color=3a1020&border_radius=12" />
-      </a>
-    </td>
+
+### <a href="https://github.com/R0nov4/tcoaal-persian">tcoaal-persian</a>
+Free Persian translation patch for The Coffin of Andy and Leyley (PC).
+
+<img src="https://img.shields.io/github/stars/R0nov4/tcoaal-persian?style=flat-square&color=7a1030&labelColor=0d1117&logo=github&logoColor=ff2a55" /> <img src="https://img.shields.io/github/forks/R0nov4/tcoaal-persian?style=flat-square&color=7a1030&labelColor=0d1117&logo=github&logoColor=ff2a55" />
+
+</td>
   </tr>
 </table>
 
 <br/>
 
-## ⟡ &nbsp;Stats
+## ⟡ &nbsp;Streak
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=R0nov4&show_icons=true&hide_border=false&theme=transparent&title_color=ff2a55&text_color=c9d1d9&icon_color=ff2a55&bg_color=0d1117&border_color=3a1020&border_radius=12" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R0nov4&layout=compact&langs_count=6&theme=transparent&title_color=ff2a55&text_color=c9d1d9&bg_color=0d1117&border_color=3a1020&border_radius=12" />
-
-<br/>
 
 <img src="https://streak-stats.demolab.com?user=R0nov4&background=0D1117&ring=FF2A55&fire=FF2A55&currStreakLabel=FF2A55&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=3A1020&border=3A1020&border_radius=12" />
 
